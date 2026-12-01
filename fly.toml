@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for 365office-vh94mg on 2026-12-01T05:54:58Z
+# fly.toml app configuration file generated for 365office on 2026-12-01T06:10:59Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = '365office-vh94mg'
+app = '365office'
 primary_region = 'iad'
 
 [build]
